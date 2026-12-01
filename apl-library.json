@@ -1,0 +1,20 @@
+{
+  "name": "sklearn",
+  "package": "scikit-learn",
+  "version": "1.0.0",
+  "title": "مكتبة sklearn — تعلم الآلة للغة APL",
+  "description": "تعلم الآلة. كلمات عربية للغة APL تلف حزمة sklearn.",
+  "entry": "sklearn_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "scikit-learn"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sklearn"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sklearn"
+}
