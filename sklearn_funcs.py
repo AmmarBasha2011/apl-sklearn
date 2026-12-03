@@ -313,7 +313,6 @@ SKLEARN_FUNCS = {
     "سايكيت_وتيلس_ديسكوفيري_كل_فونكتيونس": "sklearn.utils.discovery.all_functions",
     "سايكيت_وتيلس_ديسكوفيري_كل_يستيماتورس": "sklearn.utils.discovery.all_estimators",
     "سايكيت_وتيلس_سبارسيفونكس_أدنى_أقصى_اكسيس": "sklearn.utils.sparsefuncs.min_max_axis",
-    "سايكيت_وتيلس_سبارسيفونكس_سبارس_ضرب_مصفوفات_إلى_دينس": "sklearn.utils.sparsefuncs.sparse_matmul_to_dense",
     "سايكيت_وتيلس_سبارسيفونكس_عدد_نونزيرو": "sklearn.utils.sparsefuncs.count_nonzero",
     "سايكيت_وتيلس_سبارسيفونكس_كسك_وسيط_اكسيس_0": "sklearn.utils.sparsefuncs.csc_median_axis_0",
     "سايكيت_وتيلس_سبارسيفونكس_متوسط_فاريانك_اكسيس": "sklearn.utils.sparsefuncs.mean_variance_axis",
@@ -351,8 +350,6 @@ SKLEARN_FUNCS = {
     "سايكيت_وتيلس_مولتيكلاس_نوع_من_تارجيت": "sklearn.utils.multiclass.type_of_target",
     "سايكيت_وتيلس_مولتيكلاس_هل_مولتيلابيل": "sklearn.utils.multiclass.is_multilabel",
     "سايكيت_وتيلس_يستيماتور_تشيكس_باراميتريز_ويث_تشيكس": "sklearn.utils.estimator_checks.parametrize_with_checks",
-    "سايكيت_وتيلس_يستيماتور_تشيكس_تشيك_اري_ابي_سام_ناميسباك": "sklearn.utils.estimator_checks.check_array_api_same_namespace",
-    "سايكيت_وتيلس_يستيماتور_تشيكس_تشيك_اري_ابي_ميكسيد_ينبوتس": "sklearn.utils.estimator_checks.check_array_api_mixed_inputs",
     "سايكيت_وتيلس_يستيماتور_تشيكس_تشيك_اري_ابي_ينبوت": "sklearn.utils.estimator_checks.check_array_api_input",
     "سايكيت_وتيلس_يستيماتور_تشيكس_تشيك_اري_ابي_ينبوت_اند_قيم": "sklearn.utils.estimator_checks.check_array_api_input_and_values",
     "سايكيت_وتيلس_يستيماتور_تشيكس_تشيك_اوتلير_كوروبتيون": "sklearn.utils.estimator_checks.check_outlier_corruption",
@@ -412,7 +409,6 @@ SKLEARN_FUNCS = {
     "سايكيت_وتيلس_يستيماتور_تشيكس_تشيك_فيت_نون_نيجاتيف": "sklearn.utils.estimator_checks.check_fit_non_negative",
     "سايكيت_وتيلس_يستيماتور_تشيكس_تشيك_فيت_يديمبوتينت": "sklearn.utils.estimator_checks.check_fit_idempotent",
     "سايكيت_وتيلس_يستيماتور_تشيكس_تشيك_قاموس_ونتشانجيد": "sklearn.utils.estimator_checks.check_dict_unchanged",
-    "سايكيت_وتيلس_يستيماتور_تشيكس_تشيك_كل_زيرو_عينة_ويغتس_خطأ": "sklearn.utils.estimator_checks.check_all_zero_sample_weights_error",
     "سايكيت_وتيلس_يستيماتور_تشيكس_تشيك_كلاس_ويغت_بالانسيد_كلاسيفيرس": "sklearn.utils.estimator_checks.check_class_weight_balanced_classifiers",
     "سايكيت_وتيلس_يستيماتور_تشيكس_تشيك_كلاس_ويغت_بالانسيد_لينير_كلاسيفير": "sklearn.utils.estimator_checks.check_class_weight_balanced_linear_classifier",
     "سايكيت_وتيلس_يستيماتور_تشيكس_تشيك_كلاس_ويغت_كلاسيفيرس": "sklearn.utils.estimator_checks.check_class_weight_classifiers",
@@ -502,14 +498,10 @@ SKLEARN_FUNCS = {
 }
 
 SKLEARN_CONSTS = {
-    "سايكيت_فيتور_يكستراكتيون_نص_SCIPY_فيرسيون_BELOW_1_12": "sklearn.feature_extraction.text.SCIPY_VERSION_BELOW_1_12",
-    "سايكيت_وتيلس_فيكسيس_SCIPY_فيرسيون_BELOW_1_12": "sklearn.utils.fixes.SCIPY_VERSION_BELOW_1_12",
-    "سايكيت_وتيلس_فيكسيس_SCIPY_فيرسيون_BELOW_1_15": "sklearn.utils.fixes.SCIPY_VERSION_BELOW_1_15",
     "سايكيت_وتيلس_فيكسيس_سباري_بريسينت": "sklearn.utils.fixes.SPARRAY_PRESENT",
     "سايكيت_وتيلس_ميتاداتا_راوتينج_WARN": "sklearn.utils.metadata_routing.WARN",
     "سايكيت_وتيلس_ميتاداتا_راوتينج_ونتشانجيد": "sklearn.utils.metadata_routing.UNCHANGED",
     "سايكيت_وتيلس_ميتاداتا_راوتينج_ونوسيد": "sklearn.utils.metadata_routing.UNUSED",
-    "سايكيت_يكستيرنالس_اري_ابي_كومبات_داسك_اري_ARRAY_EXPR_ينابليد": "sklearn.externals.array_api_compat.dask.array.ARRAY_EXPR_ENABLED",
     "سايكيت_يكستيرنالس_اري_ابي_كومبات_داسك_اري_فت_NUMPY_GE_200": "sklearn.externals.array_api_compat.dask.array.fft.NUMPY_GE_200",
 }
 
