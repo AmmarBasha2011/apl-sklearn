@@ -1,3 +1,5 @@
+Last updated: 2026-12-03
+
 # مكتبة sklearn للغة APL
 
 تعلم الآلة. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sklearn`.
